@@ -21,7 +21,8 @@
 [𝘢͜𝘵͜𝘢͜book](https://kyleskewl.atabook.org)      ◞      [straw𝘱͜𝘢͜𝘨͜𝘦͜](https://morteycest.straw.page)
 
 ---
-[@ᵖᵗ-ʷᵃˡᵏ-ᵒᶠ-ᶠᵃᵐᵉ](https://github.com/pt-walk-of-fame) ᵗʰᵃⁿᵏ ʸᵒᵘ !!
+[@ᵖᵗ-ʷᵃˡᵏ-ᵒᶠ-ᶠᵃᵐᵉ](https://github.com/pt-walk-of-fame)
+[@ᵀᴴᴱ⁻ᵀᴱᴹᴾᴵˢᵀ](https://github.com/THE-TEMPIST) ᵗʰᵃⁿᵏ ʸᵒᵘ !!
 <p align="center"> 
 ᵖˡᵉᵃˢᵉ ⁿᵒᵐⁱⁿᵃᵗᵉ ᵐᵉ ᵇᵉᵍˢ
      ㅤ<br>
